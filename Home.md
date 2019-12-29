@@ -4,7 +4,7 @@
 ***
 # To Try it open the live demo in the following url:
 https://mkhasib.github.io/TinCat-website/#_=_
-## It consist of 6 sections
+## It consist of 6️⃣ sections
 
 # The 1️⃣ section is the title
 ### it contains a navbar with a responsive navagation tags along with a logo,welcome speech and styled download buttons
