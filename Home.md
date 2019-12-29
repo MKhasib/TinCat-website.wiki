@@ -29,12 +29,12 @@ https://mkhasib.github.io/TinCat-website/#_=_
 # The 6️⃣ section is the footer
 ### it contains footer , it uses bootstrap styling and fontawsome icons
 ![footer](https://i.ibb.co/LZq7XJn/6.png)
-Also,
+### Also,
 ![social media](https://i.ibb.co/7XTNTM5/8.png)
 ***
-Finally,You can see that our app is responsive for mobile too
+### Finally,You can see that our app is responsive for mobile too
 ![first responsive pic](https://i.ibb.co/NLyKZNM/9.png)
-and
+### and
 ![second responsive pic](https://i.ibb.co/rGr9qRg/10.png)
-Also, it passes firendly mobile use test by google
+### Also, it passes firendly mobile use test by google
 ![last picture](https://d1hlpam123zqko.cloudfront.net/1b8/d57b2/bc89/4bd3/af00/5cabf94041ec/large/32856.png)
