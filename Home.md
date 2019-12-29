@@ -38,3 +38,6 @@ https://mkhasib.github.io/TinCat-website/#_=_
 ![second responsive pic](https://i.ibb.co/rGr9qRg/10.png)
 ### Also, it passes firendly mobile use test by google
 ![last picture](https://d1hlpam123zqko.cloudfront.net/1b8/d57b2/bc89/4bd3/af00/5cabf94041ec/large/32856.png)
+***
+### Note:To fine the full repo and improvments on the project please check:
+https://github.com/MKhasib/TinCat
